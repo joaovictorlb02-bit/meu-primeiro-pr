@@ -1,12 +1,12 @@
 # Meu Primeiro PR
 
-Este repositorio foi criado para praticar o fluxo de contribuicao com Pull Requests.
+Este repositório foi criado para praticar o fluxo de contribuição com Pull Requests.
 
 ## Como contribuir
 
-1. Faça um fork deste repositorio
+1. Faça um fork deste repositório
 2. Crie uma branch para sua melhoria
-3. Faça suas alteracoes
+3. Faça suas alterações
 4. Abra um Pull Request
 
 ## Sobre
